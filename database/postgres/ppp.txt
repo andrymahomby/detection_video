@@ -1,0 +1,64 @@
+INSERT INTO videos (
+    id,
+    user_id,
+    filename,
+    file_path,
+    size_mb,
+    duration_seconds,
+    status
+)
+VALUES (
+    '660e8400-e29b-41d4-a716-446655440000',
+    '550e8400-e29b-41d4-a716-446655440000',
+    'video_test.mp4',
+    '/videos/video_test.mp4',
+    25.50,
+    120,
+    'UPLOADED'
+);
+
+
+INSERT INTO detections (
+    id,
+    video_id,
+    object_name,
+    confidence,
+    frame_number
+)
+VALUES (
+    '770e8400-e29b-41d4-a716-446655440000',
+    '660e8400-e29b-41d4-a716-446655440000',
+    'person',
+    0.95,
+    125
+);
+
+
+INSERT INTO reports (
+    id,
+    video_id,
+    report_name,
+    report_path
+)
+VALUES (
+    '880e8400-e29b-41d4-a716-446655440000',
+    '660e8400-e29b-41d4-a716-446655440000',
+    'rapport_video_test.pdf',
+    '/reports/rapport_video_test.pdf'
+);
+
+
+INSERT INTO notifications (
+    id,
+    user_id,
+    title,
+    message,
+    status
+)
+VALUES (
+    '990e8400-e29b-41d4-a716-446655440000',
+    '550e8400-e29b-41d4-a716-446655440000',
+    'Traitement terminé',
+    'Votre vidéo a été analysée avec succès.',
+    'UNREAD'
+);

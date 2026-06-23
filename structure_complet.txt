@@ -1,0 +1,83 @@
+object-detection-platform/
+│
+├── frontend/
+│   ├── auth-mf/
+│   ├── video-mf/
+│   ├── dashboard-mf/
+│   └── report-mf/
+│
+├── backend/
+│   │
+│   ├── api-gateway/
+│   │
+│   ├── microservices/
+│   │   │
+│   │   ├── auth-service/
+│   │   │   ├── src/
+│   │   │   ├── tests/
+│   │   │   ├── Dockerfile
+│   │   │   └── package.json
+│   │   │
+│   │   ├── video-service/
+│   │   │   ├── app/
+│   │   │   ├── tests/
+│   │   │   ├── Dockerfile
+│   │   │   └── requirements.txt
+│   │   │
+│   │   ├── ai-service/
+│   │   │   ├── app/
+│   │   │   ├── models/
+│   │   │   ├── videos/
+│   │   │   ├── tests/
+│   │   │   ├── Dockerfile
+│   │   │   └── requirements.txt
+│   │   │
+│   │   └── reporting-service/
+│   │       ├── src/
+│   │       ├── tests/
+│   │       ├── Dockerfile
+│   │       └── package.json
+│   │
+│   ├── messaging/
+│   │   ├── kafka/
+│   │   └── rabbitmq/
+│   │
+│   ├── orchestration/
+│   │   └── temporal/
+│   │
+│   └── shared/
+│       ├── dto/
+│       ├── schemas/
+│       └── utils/
+│
+├── data-processing/
+│   ├── spark-jobs/
+│   ├── batch/
+│   └── analytics/
+│
+├── database/
+│   ├── postgres/
+│   ├── migrations/
+│   └── scripts/
+│
+├── storage/
+│   ├── videos/
+│   ├── reports/
+│   └── detections/
+│
+├── infrastructure/
+│   ├── docker/
+│   ├── kubernetes/
+│   ├── monitoring/
+│   └── logging/
+│
+├── ci-cd/
+│   ├── Jenkinsfile
+│   ├── pipelines/
+│   └── scripts/
+│
+└── docs/
+    ├── architecture/
+    ├── uml/
+    ├── api/
+    └── deployment/

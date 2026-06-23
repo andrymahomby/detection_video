@@ -1,0 +1,6 @@
+from .role_repository import RoleRepository
+from .user_repository import UserRepository
+from .video_repository import VideoRepository
+from .detection_repository import DetectionRepository
+from .report_repository import ReportRepository
+from .notification_repository import NotificationRepository
